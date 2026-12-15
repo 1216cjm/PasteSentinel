@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 运行状态（不应提交）
+config.json
+state.json
+history.json
+错误日志.txt
+show.flag
+*.log
+
+# 构建产物
+dist/
+build/
+*.spec
+
+# 系统
+.DS_Store
+Thumbs.db

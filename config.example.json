@@ -1,0 +1,5 @@
+{
+  "hotkey": "ctrl+alt+q",
+  "rules_file": "rules.json",
+  "max_scan_chars": 200000
+}

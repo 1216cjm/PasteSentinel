@@ -1,0 +1,6 @@
+# Windows 剪贴板读取
+pyperclip>=1.8
+# 全局热键
+keyboard>=0.13
+# 悬浮球平滑绘制（可选）
+Pillow>=9.0
